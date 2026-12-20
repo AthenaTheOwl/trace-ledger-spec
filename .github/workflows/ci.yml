@@ -28,6 +28,12 @@ jobs:
         run: python -m uv run --with pytest pytest -q
       - name: validate examples
         run: python -m uv run python -m trace_ledger_spec validate
+      - name: verify installed examples outside the checkout
+        run: |
+          python -m pip install .
+          cd "$RUNNER_TEMP"
+          trace-ledger-spec report
+          trace-ledger-spec validate
       - name: check_migration_log
         run: python -m uv run python scripts/check_migration_log.py
 

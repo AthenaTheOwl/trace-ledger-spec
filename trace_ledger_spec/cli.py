@@ -13,7 +13,9 @@ from .validator import read_jsonl, validate_ledger
 
 _HERE = Path(__file__).resolve().parent
 _REPO_ROOT = _HERE.parent
-_DEFAULT_EXAMPLES_DIR = _REPO_ROOT / "examples"
+_DEFAULT_EXAMPLES_DIR = _HERE / "_examples"
+if not _DEFAULT_EXAMPLES_DIR.is_dir():
+    _DEFAULT_EXAMPLES_DIR = _REPO_ROOT / "examples"
 
 # These bundled examples are intentional negative cases — they demonstrate the
 # validator catching a tampered hash, a seq gap, and an off-vocabulary event

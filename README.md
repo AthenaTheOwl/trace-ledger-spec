@@ -70,17 +70,15 @@ Deploy on Streamlit Community Cloud: new app -> repo
 ## Install and run
 
 ```bash
-python -m pip install -e .
+python -m pip install .
 python -m trace_ledger_spec validate
 ```
 
-With no arguments, `validate` walks every `.jsonl` file under `examples/` and prints `pass` or `fail` per file. Three of the four shipped ledgers are intentional negative examples, so the default invocation exits 1. To mark those as expected failures:
+The installed package includes all four examples. With no paths, `validate` exits 0 when the clean ledger passes and all three negative examples fail as expected. An explicit file gets its own verdict. From the checkout, compare the incomplete export with the complete five-event fixture.
 
 ```bash
-python -m trace_ledger_spec validate \
-  --expect-fail seq_gap.jsonl \
-  --expect-fail tampered_hash.jsonl \
-  --expect-fail bad_event_type.jsonl
+python -m trace_ledger_spec validate examples/seq_gap.jsonl  # exit 1, missing sequence 2
+python -m trace_ledger_spec validate examples/valid.jsonl    # exit 0, all five events present
 ```
 
 To validate a specific file or directory:
