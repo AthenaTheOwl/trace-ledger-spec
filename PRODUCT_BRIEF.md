@@ -9,7 +9,7 @@ conformance.
 ## who it's for
 
 people building or auditing agent systems who need their logs to be
-more than free-form strings — typed events, a tamper-evident chain,
+more than free-form strings: typed events, a tamper-evident chain,
 and a controlled vocabulary so two implementations can describe the
 same run in the same shape.
 
@@ -35,8 +35,8 @@ same run in the same shape.
 ## why the spec is the deliverable
 
 the schema and the vocabulary are the load-bearing artifacts. if those
-are right, downstream tools — storage, replay, eval, conformance suite
-— can be built independently and still interoperate. shipping the
+are right, downstream tools (storage, replay, eval, conformance suite)
+can be built independently and still interoperate. shipping the
 schema first, with a reference validator that proves it is checkable,
 is the only way to make the spec a real spec instead of one repo's
 design.

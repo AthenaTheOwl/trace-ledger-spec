@@ -1,6 +1,6 @@
-# Tasks — Foundation
+# Tasks: Foundation
 
-## PR 0002 — schema, RFC, event-type vocabulary
+## PR 0002: schema, RFC, event-type vocabulary
 
 - [ ] Write `spec/trace-event.schema.json` matching R-TLS-001
       through R-TLS-004.
@@ -15,7 +15,7 @@
       `scripts/check_migration_log.py`.
 - [ ] Add `pyproject.toml`.
 
-## PR 0003 — SQLite reference ledger
+## PR 0003: SQLite reference ledger
 
 - [ ] Implement `src/trace_ledger/ledger.py` (init, append,
       iterate).
@@ -27,7 +27,7 @@
 - [ ] Write `tests/test_chain_verify.py` (tamper detection).
 - [ ] Author `examples/minimal/` with 5 hand-crafted events.
 
-## PR 0004 — replay CLI + worked example
+## PR 0004: replay CLI + worked example
 
 - [ ] Implement `src/trace_ledger/replay.py`.
 - [ ] Define `schemas/replay_report.schema.json`.

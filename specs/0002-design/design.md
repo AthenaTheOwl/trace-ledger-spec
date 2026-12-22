@@ -1,8 +1,8 @@
-# Design — Design batch
+# Design: Design batch
 
 This batch turns `event_type` from a name into a name-plus-shape, and
 turns the validator into a writer. After it lands, a tool emitting a
-ledger no longer needs to know the canonical-bytes recipe — it shells
+ledger no longer needs to know the canonical-bytes recipe. It shells
 out to `python -m trace_ledger_spec append`.
 
 ## Shape

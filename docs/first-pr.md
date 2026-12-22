@@ -1,7 +1,7 @@
 # First PR (after scaffold)
 
 The literal first PR after this v0 scaffold is PR 0002: the spec,
-the RFC, and the event-type vocabulary. No code yet — just the
+the RFC, and the event-type vocabulary. No code yet, just the
 typed shape.
 
 ## Scope
@@ -78,5 +78,5 @@ All five exit 0. `spec/VERSION` reads `0.1.0`.
 
 PR 0002 lands `decisions/DEC-TLS-000-rfc-2119-normative-spec.md`
 naming why the spec is written in RFC-2119 normative language with
-the JSON Schema as the machine-readable shadow — making the spec
+the JSON Schema as the machine-readable shadow, making the spec
 testable against any implementation, not just the reference one.
