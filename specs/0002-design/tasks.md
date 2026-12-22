@@ -1,6 +1,6 @@
-# Tasks — Design batch
+# Tasks: Design batch
 
-## PR 0005 — per-event-type payload schemas
+## PR 0005: per-event-type payload schemas
 
 - [ ] Author 11 payload schemas under `spec/payloads/`, one per
       event_type listed in `spec/event-types.yaml`.
@@ -19,7 +19,7 @@
       `spec/MIGRATIONS.md` describing the per-type payload addition
       as additive (minor bump).
 
-## PR 0006 — append CLI
+## PR 0006: append CLI
 
 - [ ] Implement `trace_ledger_spec/appender.py` with
       `append_event(ledger_path, *, event_type, payload, actor,
@@ -36,7 +36,7 @@
       `appender.append_event` with pinned timestamps.
 - [ ] Update `README.md` with an `append` example.
 
-## PR 0007 — docs and gate hardening
+## PR 0007: docs and gate hardening
 
 - [ ] Land
       `decisions/DEC-TLS-003-payload-schemas-are-per-event-type.md`.

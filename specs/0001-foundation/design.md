@@ -1,4 +1,4 @@
-# Design — Foundation
+# Design: Foundation
 
 ## Shape
 

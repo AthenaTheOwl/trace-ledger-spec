@@ -1,6 +1,6 @@
 # trace-ledger-spec
 
-Four committed ledgers. One is clean. The other three each carry a single planted defect — an event type off the vocabulary, a sequence number that skips, a payload edited after its hash was taken. The validator catches all three and names the rule that did it.
+Four committed ledgers. One is clean. The other three each carry a single planted defect: an event type off the vocabulary, a sequence number that skips, a payload edited after its hash was taken. The validator catches all three and names the rule that did it.
 
 ## What it does
 
@@ -8,7 +8,7 @@ An agent trace is only worth trusting if you cannot quietly change it after the 
 
 Every event is content-addressed. Its `event_id` is the sha256 of its own bytes, and each event names the `event_id` before it, so the file is a hash chain. Edit a payload and the recomputed hash stops matching. Drop or reorder an event and the `prev_hash` link breaks. The spec is the contract; the validator is what enforces it before anyone has to take the ledger on faith.
 
-v0.1 ships the spec, the vocabulary, the validator, and four worked example ledgers — one clean, three with planted bugs. Later versions add a storage backend, a chain-verify CLI, and a replay CLI; see [STATUS.md](STATUS.md).
+v0.1 ships the spec, the vocabulary, the validator, and four worked example ledgers: one clean, three with planted bugs. Later versions add a storage backend, a chain-verify CLI, and a replay CLI; see [STATUS.md](STATUS.md).
 
 ## Try it
 
@@ -35,7 +35,7 @@ tampered_hash.jsonl    5  FAIL     payload altered; event_id no longer matches i
 all examples behaved as designed.
 ```
 
-Read-only, no network, no args. It validates the four committed ledgers and shows the clean one passing and each planted bug — off-vocabulary type, seq gap, tampered payload — being caught by the rule it was meant to trip, so you can see what the spec enforces before adopting it.
+Read-only, no network, no args. It validates the four committed ledgers and shows the clean one passing and each planted bug (off-vocabulary type, seq gap, tampered payload) being caught by the rule it was meant to trip, so you can see what the spec enforces before adopting it.
 
 ## Live demo
 
@@ -135,11 +135,11 @@ Covers schema validation, seq monotonicity, content-addressable hash verificatio
 
 ## Related
 
-- [PRODUCT_BRIEF.md](PRODUCT_BRIEF.md) — what this is for and what it is not.
-- [SYSTEM_MAP.md](SYSTEM_MAP.md) — pieces and how they fit.
-- [STATUS.md](STATUS.md) — current state, known limits, next feature queue.
-- [AGENTS.md](AGENTS.md) — contract for agents working in this repo.
-- [specs/0001-foundation/](specs/0001-foundation/) — the original
+- [PRODUCT_BRIEF.md](PRODUCT_BRIEF.md): what this is for and what it is not.
+- [SYSTEM_MAP.md](SYSTEM_MAP.md): pieces and how they fit.
+- [STATUS.md](STATUS.md): current state, known limits, next feature queue.
+- [AGENTS.md](AGENTS.md): contract for agents working in this repo.
+- [specs/0001-foundation/](specs/0001-foundation/): the original
   requirements / design / tasks / acceptance for the foundation.
 
 ## License

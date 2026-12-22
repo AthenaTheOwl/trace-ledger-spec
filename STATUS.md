@@ -4,25 +4,25 @@
 
 v0.1 ships:
 
-- `spec/trace-event.schema.json` — json schema draft 2020-12 for the
+- `spec/trace-event.schema.json`: json schema draft 2020-12 for the
   canonical event shape, with `event_id`, `ledger_id`, `seq`,
   `timestamp`, `actor`, `event_type`, `payload`, `prev_hash` all
   required.
-- `spec/event-types.yaml` — controlled vocabulary, version-pinned at
+- `spec/event-types.yaml`: controlled vocabulary, version-pinned at
   `0.1.0`, with 11 named event types covering session lifecycle, tool
   calls, model generations, policy decisions, and ledger notes.
-- `spec/VERSION` and `spec/MIGRATIONS.md` — semver discipline scaffold.
-- `trace_ledger_spec/validator.py` — pure-python reference validator;
+- `spec/VERSION` and `spec/MIGRATIONS.md`: semver discipline scaffold.
+- `trace_ledger_spec/validator.py`: pure-python reference validator;
   no native deps beyond `jsonschema` and `PyYAML`.
-- `trace_ledger_spec/cli.py` — `python -m trace_ledger_spec validate`
+- `trace_ledger_spec/cli.py`: `python -m trace_ledger_spec validate`
   walks `examples/*.jsonl` with no args.
-- `examples/` — four ledgers: `valid.jsonl` (5 events, passes),
+- `examples/`: four ledgers: `valid.jsonl` (5 events, passes),
   `seq_gap.jsonl` (seq jumps 1 to 3), `tampered_hash.jsonl` (last
   payload altered, event_id stale), `bad_event_type.jsonl` (vocab
   violation).
-- `scripts/regen_examples.py` — regenerates the example ledgers
+- `scripts/regen_examples.py`: regenerates the example ledgers
   byte-deterministically using `validator.compute_event_id`.
-- `tests/` — pytest suite with seven files: `test_schema.py`,
+- `tests/`: pytest suite with seven files: `test_schema.py`,
   `test_seq.py`, `test_hash.py`, `test_vocab.py`, `test_examples.py`,
   `test_cli.py`, `test_duplicate_keys.py`.
 - `pyproject.toml` with `[dependency-groups]` for dev deps and
@@ -42,7 +42,7 @@ v0.1 ships:
   from pypi has no `examples/` directory next to the package; users
   would pass an explicit path.
 - the controlled vocabulary is a flat list of 11 names. there is no
-  per-type payload schema yet — `payload` is any object.
+  per-type payload schema yet; `payload` is any object.
 - no conformance suite for second-implementation compliance.
 - numbers are hashed after conversion to a python float, so the reader
   rejects a number whose decimal value differs from the canonical text

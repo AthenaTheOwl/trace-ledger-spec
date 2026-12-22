@@ -1,4 +1,4 @@
-# Acceptance — v0 Foundation
+# Acceptance: v0 Foundation
 
 "v0 done" means the spec is published, the SQLite reference
 implements it, the replay CLI works on a worked example, and the
@@ -27,7 +27,7 @@ python -m trace_ledger replay runs/example.db \
 - `python -m pytest` exits 0.
 - `python scripts/voice_lint.py spec/ docs/ README.md` exits 0.
 - `python scripts/validate_schemas.py spec/` exits 0.
-- `python scripts/validate_examples.py examples/` exits 0 — every
+- `python scripts/validate_examples.py examples/` exits 0: every
   example event validates and every example ledger's chain
   verifies.
 - `python scripts/check_migration_log.py` exits 0.

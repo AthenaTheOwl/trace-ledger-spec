@@ -1,4 +1,4 @@
-# Acceptance — Design batch
+# Acceptance: Design batch
 
 "design batch done" means every event_type has a payload schema, the
 validator enforces it, and an `append` CLI produces ledgers that the
@@ -38,7 +38,7 @@ python -m trace_ledger_spec validate /tmp/demo.jsonl
   examples still report `expect_fail` correctly.
 - `python scripts/voice_lint.py spec/ docs/ README.md` exits 0
   against the new payload-schema descriptions.
-- `python scripts/check_migration_log.py` exits 0 — the `0.2.0`
+- `python scripts/check_migration_log.py` exits 0: the `0.2.0`
   bump has a row in `spec/MIGRATIONS.md`.
 
 ## Artifacts that must exist
